@@ -1,1 +1,2 @@
-Welcome to the LearnReactNative wiki!
+###React Native入门
+学习RN的过程学得很痛苦。这方面的资料一直觉得没有比较好的从入门到上手的教程，这个项目主要整理我学习的过程，希望能给大家带来一些帮助
